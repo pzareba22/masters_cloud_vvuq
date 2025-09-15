@@ -1,2 +1,2 @@
-./terraform/private_key.pem
-./lambda_src/src/
+terraform/private_key.pem
+lambda_src/src/
