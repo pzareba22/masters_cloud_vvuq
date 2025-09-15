@@ -1,0 +1,8 @@
+[submodule "CloudVVUQ"]
+	path = CloudVVUQ
+	url = git@github.com:pzareba22/CloudVVUQ.git
+	branch = external-storage
+[submodule "EasyVVUQ"]
+	path = EasyVVUQ
+	url = git@github.com:pzareba22/EasyVVUQ.git
+	branch = dev
