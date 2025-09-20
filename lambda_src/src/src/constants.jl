@@ -1,0 +1,16 @@
+const tauinitLV     = 0.00;                              # initialise the cycle (-)
+const tauS1LV       = 0.30;                              # systolic tau (Bjordalsbakke)
+const tauS2LV       = 0.45;                              # diastolic tau (Korakianitis)
+const tauinitRV     = 0.00;                          # same as tauinitLV
+const tauS1RV       = 0.30;                          # same as tauS1LV
+const tauS2RV       = 0.45;                          # same as tauS2RV
+const tauinitLA     = 0.92;                          # initial time of atrial systole (Korakianitis)
+const tauS1LA       = 0.96;                          # time of systolic phrase peak (Korakianitis)
+const tauS2LA       = 1.00;                          # time of systolic phrase end (Korakianitis)
+const tauinitRA     = 0.92;                          # same as tauinitLA
+const tauS1RA       = 0.96;                          # same as tauS1LA
+const tauS2RA       = 1.00;                          # same as tauS2LA
+const mcfp          = 6.0                          # mean circulatory filling pressure
+const init_VLV      = 160.0                        # Initial volume of LV
+const init_V_tot_un = 5400.0   
+const REGswitch     = 1.0
